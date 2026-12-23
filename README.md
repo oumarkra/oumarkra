@@ -1,6 +1,6 @@
 # Oumar KRA
 
-**Ingénieur en IA & Data Science | Spécialiste en suivi-évaluation**<br>
+**Ingénieur en IA & Data Science | Expert en suivi-évaluation**<br>
 Abidjan, Côte d'Ivoire
 
 Les projets de développement produisent beaucoup de données et de rapports, mais peu servent vraiment à décider. Je travaille sur ce point : je mets l'intelligence artificielle au service de la collecte, de l'analyse et de l'évaluation.
@@ -48,4 +48,4 @@ Je dirige **SITEP**, une société qui réalise des études socioéconomiques, d
 
 ---
 
-*AI & Data Science engineer and M&E specialist based in Abidjan. I build AI assistants and data analysis tools for development projects. Open to consulting assignments, remote or in Côte d'Ivoire.*
+*AI & Data Science engineer and M&E expert based in Abidjan. I build AI assistants and data analysis tools for development projects. Open to consulting assignments, remote or in Côte d'Ivoire.*
