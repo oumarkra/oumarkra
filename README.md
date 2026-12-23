@@ -20,7 +20,7 @@ Je dirige **SITEP**, une société qui réalise des études socioéconomiques, d
 |---|---|---|
 | [Évaluation d'impact de Progresa](https://github.com/oumarkra/evaluation-impact-progresa) | Évaluation d'impact | Double différence sur 26 376 enfants : +3,4 points de scolarisation, là où un simple avant / après conclut à un échec |
 | [Tableau de bord Kobo avec carte](https://github.com/oumarkra/tableau-de-bord-kobo) | Suivi-évaluation | Du formulaire à la carte des régions, sans déclarer une cible atteinte quand l'échantillon ne permet pas de conclure |
-| [Complications du diabète](https://github.com/oumarkra/memoire-diabete-xgboost-shap) | Machine learning, santé | Mémoire de master repris : repérer les patients à risque de maladie du cœur ou du rein, sur 16 746 patients réels |
+| [Complications du diabète](https://github.com/oumarkra/memoire-diabete-xgboost-shap) | Machine learning, santé | Mémoire de master repris : repérer les patients à risque de maladie du cœur ou du rein, sur 16 746 patients réels, avec un chat qui cite ses sources |
 | [Assistant RAG pour le suivi-évaluation](https://github.com/oumarkra/assistant-rag-suivi-evaluation) | RAG | Répond à partir de documents, cite ses sources et refuse de répondre hors sujet |
 | [Agent de reporting Kobo](https://github.com/oumarkra/agent-reporting-kobo) | Agent IA | Transforme un export d'enquête en rapport Word, avec contrôle de chaque chiffre |
 | [Analyse des réponses ouvertes](https://github.com/oumarkra/analyse-reponses-ouvertes) | NLP | 94,6 % sur des avis de films, 72,5 % sur des réponses d'enquête : mesurer un modèle hors de son domaine |
