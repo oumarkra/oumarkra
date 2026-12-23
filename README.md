@@ -40,7 +40,7 @@ Je dirige **SITEP**, une société qui réalise des études socioéconomiques, d
 
 ## Formation et certifications
 
-- Diplôme d'ingénieur en IA, spécialisation Data Science, Dakar Institute of Technology
+- Master en Intelligence Artificielle, spécialité Data Science, Dakar Institute of Technology
 - Ingénieur en Réseaux et Télécommunications, Groupe ITA
 - Certifications ITCILO : gestion de projets et programmes, suivi-évaluation, évaluation d'impact
 
